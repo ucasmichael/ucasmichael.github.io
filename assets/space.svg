@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420" fill="none">
+  <defs>
+    <radialGradient id="fade"><stop offset=".35" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+    <mask id="ground"><ellipse cx="282" cy="324" rx="283" ry="100" fill="url(#fade)"/></mask>
+    <mask id="air"><ellipse cx="300" cy="195" rx="276" ry="205" fill="url(#fade)"/></mask>
+    <pattern id="grid" patternUnits="userSpaceOnUse" width="44" height="44" patternTransform="matrix(.887 -.188 .462 .362 387 316)">
+      <path d="M0 44V0h44" stroke="#abc6f5" stroke-width="1.5"/>
+      <circle r="2" fill="#759ee3"/>
+    </pattern>
+    <pattern id="points" width="15" height="15" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r=".94" fill="#a8c7f7"/>
+    </pattern>
+    <radialGradient id="shadow"><stop stop-color="#6793eb" stop-opacity=".42"/><stop offset="1" stop-color="#6b99fb" stop-opacity="0"/></radialGradient>
+    <g id="cross" stroke="#7fa7f8" stroke-width="1.15"><path d="M0-4V4M-4 0H4"/></g>
+    <g id="pin"><circle r="5" fill="#fff" stroke="#507ff2"/><circle r="2.4" fill="#245fea"/></g>
+    <marker id="arrow" viewBox="0 0 7 6" refX="6" refY="3" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 7 3 0 6l1-3z" fill="#3a70df"/>
+    </marker>
+  </defs>
+  <rect width="560" height="420" fill="url(#points)" mask="url(#air)" opacity=".62"/>
+  <rect y="202" width="560" height="218" fill="url(#grid)" mask="url(#ground)"/>
+  <ellipse cx="385" cy="317" rx="106" ry="36" fill="url(#shadow)"/>
+  <ellipse cx="162" cy="361" rx="69" ry="25" fill="url(#shadow)"/>
+  <g stroke="#6592ed" stroke-width=".85" stroke-dasharray="4 4" opacity=".8">
+    <path d="M117 278v81l30 23 57-12v-72M147 323v59M117 359l57-12 30 23"/>
+    <ellipse cx="387" cy="316" rx="83" ry="34"/>
+    <path d="M387 316V142M161 164V52M105 70H487" opacity=".65"/>
+  </g>
+  <path d="M61 211C75 121 154 95 233 142S300 284 379 257 439 117 521 148" stroke="#4076f5" stroke-width="1.65" stroke-dasharray="5 5"/>
+  <use href="#pin" x="61" y="211"/><use href="#pin" x="233" y="142"/><use href="#pin" x="521" y="148"/>
+  <g stroke="#3a70df" stroke-width="1.35" marker-end="url(#arrow)">
+    <path d="M64 326v-40"/><path d="M64 326l37-8"/><path d="M64 326l-21 17"/>
+  </g>
+  <circle cx="64" cy="326" r="2.4" fill="#2156d8"/>
+  <g fill="#205bdb" font-family="Georgia,serif" font-size="14" font-style="italic">
+    <text x="61" y="279">z</text><text x="104" y="319">x</text><text x="33" y="353">y</text>
+  </g>
+  <use href="#cross" x="106" y="70"/><use href="#cross" x="297" y="41"/><use href="#cross" x="511" y="275"/>
+  <use href="#cross" x="283" y="348"/><use href="#cross" x="83" y="241"/>
+</svg>

@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Yixuan Li, a master's student at CASIA, studies spatial intelligence for robots, from depth-aware perception and dexterous demonstrations to data selection for policy post-training.">
+  <title>Yixuan Li · Spatial Intelligence</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="main.js" defer></script>
+</head>
+<body id="about">
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="3"/><path d="m4 6.5 8 6 8-6"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path d="M6 4.6c0-1 .9-1.6 1.8-1.1l12.1 7.4c.9.5.9 1.7 0 2.2L7.8 20.5c-.9.5-1.8-.1-1.8-1.1Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="compare" viewBox="0 0 24 24"><path d="M12 2v20M8 5H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h3m8 0h3a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-3"/></symbol>
+    <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></symbol>
+    <symbol id="chevron" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+  </svg>
+  <a class="skip" href="#research">Skip to research</a>
+  <header>
+    <div class="wrap topbar">
+      <a class="brand" href="#about">Personal Homepage</a>
+      <nav aria-label="Main navigation">
+        <a class="anchor" href="#about" aria-current="location">About</a>
+        <a class="anchor" href="#research">Research</a>
+        <a class="anchor" href="#projects">Projects</a>
+        <button type="button" data-open="1" aria-haspopup="dialog">Demos</button>
+        <a class="email" aria-label="Email Yixuan Li" href="mailto:liyixuan223@mails.ucas.ac.cn">
+          <svg aria-hidden="true"><use href="#mail"/></svg><span>Email</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero" aria-labelledby="name">
+      <div class="bio">
+        <h1 id="name"><span class="hello">Hi there! I am</span><span class="name">Yixuan Li<span class="period">.</span></span></h1>
+        <p class="intro">I’m a first-year master’s student at the Institute of Automation, Chinese Academy of Sciences (<a href="https://www.ia.cas.cn/" target="_blank" rel="noopener">CASIA</a>), advised by Prof. <a href="https://people.ucas.ac.cn/~zhaodongbin?language=en" target="_blank" rel="noopener">Dongbin Zhao</a> and Prof. <a href="https://people.ucas.edu.cn/~lihaoran2023" target="_blank" rel="noopener">Haoran Li</a>.</p>
+        <p class="focus">My research centers on <strong>physical intelligence for physical AI</strong>, spanning geometry-aware learning, dexterous manipulation, and data-driven policy improvement.</p>
+        <p class="question-intro">I explore this direction through three interconnected questions, progressing from geometric learning to human-to-robot knowledge transfer and ultimately to policy learning.</p>
+        <ol class="agenda" role="list">
+          <li>
+            <span aria-hidden="true">01</span>
+            <div>
+              <strong class="agenda-title">Geometric Learning</strong>
+              <span class="agenda-question">How can depth information enhance the geometric understanding and spatial reasoning capabilities of vision-language-action models?</span>
+              <a class="reference" href="https://arxiv.org/abs/2510.14836" target="_blank" rel="noopener"><small>Paper</small>QDepth-VLA<svg aria-hidden="true"><use href="#external"/></svg></a>
+            </div>
+          </li>
+          <li>
+            <span aria-hidden="true">02</span>
+            <div>
+              <strong class="agenda-title">Human-to-Robot Knowledge Transfer</strong>
+              <span class="agenda-question">How can egocentric human videos be efficiently transformed into dynamically feasible robot demonstrations in simulation?</span>
+              <a class="reference" href="https://arxiv.org/abs/2612.22349" target="_blank" rel="noopener"><small>Paper</small>SuperDexGen<svg aria-hidden="true"><use href="#external"/></svg></a>
+            </div>
+          </li>
+          <li>
+            <span aria-hidden="true">03</span>
+            <div>
+              <strong class="agenda-title">Data-Centric Policy Learning</strong>
+              <span class="agenda-question">What types of teleoperation data are more valuable for post-training and improving the generalization of manipulation policies?</span>
+              <a class="reference" href="#projects"><small>Project</small>Bimanual Clothes Folding<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            </div>
+          </li>
+        </ol>
+      </div>
+      <div class="illustration" aria-hidden="true">
+        <img src="assets/arm.webp" width="1680" height="1260" alt="" fetchpriority="high">
+      </div>
+    </section>
+
+    <section class="work" id="research" aria-labelledby="selected">
+      <h2 id="selected">Selected Research</h2>
+      <div class="projects">
+        <article>
+          <button class="media" type="button" data-open="0" aria-label="Compare RGB images and QDepth-VLA depth predictions" aria-haspopup="dialog">
+            <span class="pair">
+              <img src="assets/depth/rgb-1.webp" alt="A robotic gripper above a table with two bowls">
+              <img src="assets/depth/depth-1.webp" alt="The corresponding colorized depth prediction">
+            </span>
+            <span class="cue"><svg aria-hidden="true"><use href="#compare"/></svg>Compare</span>
+          </button>
+          <div class="summary">
+            <p class="topic"><span>01</span>Spatial perception</p>
+            <div class="paper-heading">
+              <div class="title-line"><h3>QDepth-VLA:</h3><span class="pub-badge">AAMAS 2026</span></div>
+              <p class="paper-title">Quantized Depth Prediction as Auxiliary Supervision for Vision-Language-Action Models</p>
+            </div>
+            <p class="keywords"><span>Quantized depth supervision</span> <span>MoE architecture</span></p>
+            <div class="abstract">
+              <p>Depth prediction is introduced as an auxiliary training task. Depth maps are first obtained from RGB observations through monocular depth estimation, then encoded as discrete tokens by a frozen VQ-VAE. A dedicated depth expert predicts these tokens from an RGB image and a language instruction within a mixture-of-experts (MoE) architecture.</p>
+              <p>The MoE architecture coordinates the vision-language backbone with dedicated depth and action experts, allowing geometric features to support action prediction while limiting interference with pretrained representations. At deployment, only one RGB view is required.</p>
+            </div>
+            <ol class="contributions" aria-label="QDepth-VLA contributions">
+              <li><b>Quantized depth supervision.</b> Geometric relationships are learned through depth prediction as an auxiliary task for the VLA.</li>
+              <li><b>Dedicated Depth Expert.</b> Quantized depth tokens provide compact, noise-tolerant supervision instead of raw pixel depth.</li>
+              <li><b>Cross-benchmark validation.</b> Results on Simpler, LIBERO and real-robot experiments validate the contribution of quantized depth supervision to spatial reasoning and manipulation.</li>
+            </ol>
+            <p class="result"><strong>94.9%</strong> average success on LIBERO</p>
+            <div class="links">
+              <button class="disclosure" type="button" aria-expanded="false" aria-controls="depth-method">Architecture<svg aria-hidden="true"><use href="#chevron"/></svg></button>
+              <a href="https://arxiv.org/abs/2510.14836" target="_blank" rel="noopener">Paper<svg aria-hidden="true"><use href="#external"/></svg></a>
+              <a href="https://github.com/ucasmichael/QDepth-VLA" target="_blank" rel="noopener">Code<svg aria-hidden="true"><use href="#external"/></svg></a>
+            </div>
+          </div>
+          <div class="method-panel" id="depth-method" hidden>
+            <figure>
+              <h4>Training the depth and action experts together</h4>
+              <div class="diagram">
+                <button type="button" class="zoom" aria-label="Enlarge QDepth-VLA architecture" aria-pressed="false">
+                  <img loading="lazy" src="assets/methods/qdepth-vla.webp" width="2480" height="1214" alt="The frozen VQ-VAE produces depth targets for a depth expert. A MoE architecture coordinates visual, language, depth, proprioception and action experts.">
+                </button>
+              </div>
+              <figcaption>Codebook indices are predicted by the depth expert while robot control is learned by the action expert through flow matching. The depth-loss weight is gradually reduced so that training shifts from geometric alignment to action refinement.</figcaption>
+            </figure>
+          </div>
+        </article>
+        <article>
+          <button class="media" type="button" data-open="1" aria-label="Play the SuperDexGen starfruit and spoon demo" aria-haspopup="dialog">
+            <img src="assets/dexterity/poster.webp" alt="Two dexterous robot hands placing a starfruit and a spoon in a bowl">
+            <span class="cue"><svg aria-hidden="true"><use href="#play"/></svg>Play demo</span>
+          </button>
+          <div class="summary">
+            <p class="topic"><span>02</span>Demonstration generation</p>
+            <div class="paper-heading">
+              <h3>SuperDexGen:</h3>
+              <p class="paper-title">Generating Dexterous Manipulation Demonstrations from Egocentric Human Videos via Hand-Object Tracking and Contact-Guided Curriculum Learning</p>
+            </div>
+            <p class="keywords"><span>Real2Sim2Real</span> <span>Occlusion-aware hand-object tracking</span> <span>Contact-guided curriculum</span></p>
+            <div class="abstract">
+              <p>Hand-object tracking and retargeting are performed on RGB-D observations from egocentric human videos. Occlusion robustness is achieved by aligning visible-region RGB-D geometry and completing hidden motion with temporal observations before and after each occlusion. The refined motion is then retargeted into dexterous manipulation data for a bimanual humanoid robot.</p>
+              <p>During dynamics optimization, fingertip contact transitions define curriculum stages, while contact correction establishes valid reset states. The final stage is learned first, followed by progressively earlier stages. As performance improves, physical assistance to the object is gradually reduced. The resulting dynamically feasible trajectories are then used to fine-tune π<sub>0.5</sub>.</p>
+            </div>
+            <ol class="contributions" aria-label="SuperDexGen contributions">
+              <li><b>Occlusion-robust tracking refinement.</b> Visible RGB-D geometry and temporal completion are combined to recover consistent hand-object trajectories.</li>
+              <li><b>Contact-guided unified curriculum.</b> Contact transitions coordinate backward horizon expansion with per-reference assistance withdrawal.</li>
+              <li><b>Efficient demonstration-generation framework for dexterous manipulation.</b> Tracking and dynamics optimization convert egocentric human videos into dexterous manipulation data for a bimanual humanoid robot, followed by zero-shot deployment on a real robot.</li>
+            </ol>
+            <p class="result"><strong>47.36%</strong> <span>less training GPU time per input reference<br><b>36.88%</b> zero-shot success with π<sub>0.5</sub> across 8 real-robot tasks</span></p>
+            <div class="links">
+              <button class="disclosure" type="button" aria-expanded="false" aria-controls="dex-method">Architecture<svg aria-hidden="true"><use href="#chevron"/></svg></button>
+              <a href="https://arxiv.org/abs/2612.22349" target="_blank" rel="noopener">Paper<svg aria-hidden="true"><use href="#external"/></svg></a>
+              <a href="https://superdexgen-project.pages.dev/" target="_blank" rel="noopener">Project page<svg aria-hidden="true"><use href="#external"/></svg></a>
+            </div>
+          </div>
+          <div class="method-panel" id="dex-method" hidden>
+            <div class="stages" role="group" aria-label="SuperDexGen method">
+              <button type="button" aria-pressed="true" aria-controls="tracking">1. Tracking and retargeting</button>
+              <button type="button" aria-pressed="false" aria-controls="dynamics">2. Dynamics optimization</button>
+            </div>
+            <figure id="tracking">
+              <div class="diagram">
+                <button type="button" class="zoom" aria-label="Enlarge hand–object tracking diagram" aria-pressed="false">
+                  <img loading="lazy" src="assets/methods/tracking.webp" width="2240" height="967" alt="Hand and object pose estimates are refined using 2D reprojection, 3D registration and temporal completion. Inverse kinematics maps the motion to the robot.">
+                </button>
+              </div>
+              <figcaption>We align visible hand and object poses with image masks and 3D point clouds. Observations on both sides of a hidden interval constrain the missing poses and limit drift.</figcaption>
+            </figure>
+            <figure id="dynamics" hidden>
+              <div class="diagram">
+                <button type="button" class="zoom" aria-label="Enlarge contact-guided curriculum diagram" aria-pressed="false">
+                  <img loading="lazy" src="assets/methods/dynamics.webp" width="2240" height="854" alt="Contact changes define valid reset states and stages. The training horizon expands backward as the simulator withdraws assistance.">
+                </button>
+              </div>
+              <figcaption>Each reference has its own starting stage and assistance level. We use successful simulation trajectories to fine-tune π<sub>0.5</sub>. At the reported training endpoints, this curriculum used <b>47.36% less GPU time per input reference</b> than FlashDexRetarget.</figcaption>
+            </figure>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="work" id="projects" aria-labelledby="projects-heading">
+      <h2 id="projects-heading">Projects</h2>
+      <div class="projects">
+        <article>
+          <button class="media" type="button" data-open="2" aria-label="Play the dual-arm clothes folding demo" aria-haspopup="dialog">
+            <img src="assets/folding/poster.webp" alt="A bimanual Songling Cobot Magic platform folding a yellow shirt with binary grippers">
+            <span class="cue"><svg aria-hidden="true"><use href="#play"/></svg>Play demo</span>
+          </button>
+          <div class="summary">
+            <p class="topic"><span>01</span>Teleoperation data curation</p>
+            <h3>Bimanual Clothes Folding</h3>
+            <p class="keywords"><span>Failure recovery</span> <span>Data selection</span> <span>Policy post-training</span></p>
+            <div class="abstract">
+              <p>During teleoperation, RGB observations were collected with reduced gripper friction, providing more examples of recovery from failed grasps. More than <b>500 trajectories</b> were screened, and <b>90</b> were retained. Failure recovery accounted for <b>about half of the training data</b>.</p>
+              <p>The selected data mix was used to fine-tune a three-view π<sub>0.5</sub> policy, which was evaluated on a bimanual Songling Cobot Magic platform with binary grippers.</p>
+            </div>
+            <p class="result"><strong>90%</strong> real-world folding success</p>
+            <div class="links">
+              <button class="disclosure" type="button" aria-expanded="false" aria-controls="fold-method">Data workflow<svg aria-hidden="true"><use href="#chevron"/></svg></button>
+              <button data-open="2" aria-haspopup="dialog">Watch trial<svg aria-hidden="true"><use href="#arrow"/></svg></button>
+            </div>
+          </div>
+          <div class="method-panel" id="fold-method" hidden>
+            <h4>From teleoperation to real-world folding</h4>
+            <ol class="workflow" role="list">
+              <li><span>Collection</span><b>500+ trajectories</b>RGB observations were collected during teleoperation with reduced gripper friction to create more recovery demonstrations.</li>
+              <li><span>Selection</span><b>90 trajectories</b>Recorded trials were screened, and demonstrations for post-training were retained.</li>
+              <li><span>Data mix</span><b>≈50% failure recovery</b>Recovery examples were included to represent resumption after a failed grasp.</li>
+              <li><span>Fine-tuning</span><b>Three-view π<sub>0.5</sub></b>The selected mix was used for fine-tuning and evaluation on a bimanual Songling Cobot Magic platform with binary grippers.</li>
+            </ol>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <a href="mailto:liyixuan223@mails.ucas.ac.cn"><svg aria-hidden="true"><use href="#mail"/></svg>liyixuan223@mails.ucas.ac.cn</a>
+    <a href="#about" aria-label="Back to top">Back to top<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+  </footer>
+
+  <dialog id="viewer" aria-labelledby="demo-title">
+    <div class="dialog-head">
+      <h2 id="demo-title" aria-live="polite"></h2>
+      <button class="round" type="button" id="dismiss" aria-label="Close viewer" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button>
+    </div>
+    <div id="comparison" hidden>
+      <div class="compare-frame">
+        <img class="prediction" src="assets/depth/depth-1.webp" alt="Colorized depth predicted by QDepth-VLA">
+        <img class="rgb" src="assets/depth/rgb-1.webp" alt="Input view of a tabletop manipulation task">
+        <span class="left-label">RGB</span><span class="right-label">Predicted depth</span>
+        <span class="handle" aria-hidden="true"></span>
+        <input type="range" min="0" max="100" value="50" aria-label="Reveal RGB image over predicted depth">
+      </div>
+      <div class="scenes" role="group" aria-label="Example scene">
+        <button aria-pressed="true">Scene 1</button><button aria-pressed="false">Scene 2</button><button aria-pressed="false">Scene 3</button>
+      </div>
+    </div>
+    <video id="video" muted playsinline controls preload="none" hidden aria-describedby="detail"></video>
+    <p id="detail"></p>
+    <div class="dialog-foot">
+      <button id="previous" type="button"><svg aria-hidden="true"><use href="#arrow"/></svg>Previous</button>
+      <span id="count"></span>
+      <button id="next" type="button">Next<svg aria-hidden="true"><use href="#arrow"/></svg></button>
+    </div>
+  </dialog>
+</body>
+</html>
